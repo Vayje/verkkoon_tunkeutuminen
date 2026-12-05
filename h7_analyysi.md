@@ -61,6 +61,7 @@ Tehtävän tarkoituksena on analysoida signaali käyttäen jotain uutta työkalu
 Löysin tekoälyn (Claude sonnet 5.5) avustuksella githubista repositorion, jossa oli useampi rtl_433 näyte, ja valitsin sieltä itselleni alecto sääanturin näytteen. Työkaluksi valikoitui inspectrum. Työkalun asennus onnistui komennolla "sudo apt install inspectrum".  
 
 Kun näyte oli ladattu ja työkalu asennettu, siirryin avaamaan näytteen komennolla "inspectrum g001_433.92M_250k.cu8".  
+
 <img width="1918" height="679" alt="kuva" src="https://github.com/user-attachments/assets/dc73935e-5108-4a05-a8db-02635cb544ea" />  
 
 ---  
@@ -79,7 +80,6 @@ Sääanturi lähettää tietoa vilkuttamalla radiosignaalia päälle ja pois, ja
 
 Yhteenvetona voisin sanoa, että työkalun valinta oli ehkä vähän heikko. Inspectrum on laajahko ja vaikean käyttöliittymän omaava työkalu, ja en saanut oikein tekoälyn avullakaan siitä mitään irti. Radiosignaalit tuntuvat hieman haastavilta, ja pään seinään hakkaamisen tahto kasvaa kun linux crashailee kuormittavan työkalun ansiosta. URH käveli tästä kurssista voittajana pihalle inspectrumin yli. 
 
----  
 
 ## Lähteet
 1. https://terokarvinen.com/verkkoon-tunkeutuminen-ja-tiedustelu
